@@ -1,6 +1,8 @@
 # Why
 
-Long ago when I first started learning web development I remember being amazed at how one could leverage CSS to style HTML elements. I remember writing huge blocks of CSS that were not reusable but slowly learned about the component based approach to writing CSS classes and eventually stumbled upon the SASS. I have been using SASS for close to 3 years now and could not really imagine any other way of styling components. In one sense what I really enjoy about SASS are features such as variables, mixings and nesting (CSS does allows for the declaration of variables but the notation in SASS is much cleaner in my opinion).
+Long ago when I first started learning web development I remember being amazed at how one could leverage CSS to style HTML elements. I remember writing huge blocks of CSS that were not reusable but slowly learned about the component based approach to writing CSS classes and eventually stumbled upon the SASS. I have been using SASS for close to 3 years now and could not really imagine any other way of styling components. 
+
+SASS offers rich features such as variables, mixings and nesting (CSS does allows for the declaration of variables but the notation in SASS is much cleaner in my opinion).
 
 When [Andrei](https://github.com/aneagoie) first presented the concept of Styled Components I was extremely reluctant to accept this new approach. 
 
