@@ -11,7 +11,7 @@ However my attitude towards Styled Components slow changed as I wrote more of th
 # Before
 ____
 
-I wanted to create a reusable custom button component that could accept a number of props and be styled according to the props it receives. Prior to the implementation of styled components the solution that I used was to store a default CSS class name inside a variable. Inside the return statement of the Custom Button functional component there were 2 if statements that changed the CSS class name.
+I wanted to create a reusable custom button component that could accept a number of props and use these props to style a Button element. Prior to the implementation of styled components the solution that I used was to store a default CSS class name inside a variable and append additional classes such as "google-sign-in" using if statements.
 
 ```javascript
   let buttonClassName = 'custom-button';
