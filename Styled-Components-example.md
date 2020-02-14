@@ -8,7 +8,7 @@ When [Andrei](https://github.com/aneagoie) first presented the concept of Styled
 
 ![Twitching face](https://im7.ezgif.com/tmp/ezgif-7-145215e38136.gif). 
 
-However my attitude towards Styled Components slow changed as I wrote more of them. In particular I remember the exact moment when I saw their usefulness.
+However my attitude towards Styled Components slow changed as I wrote more of them. In particular I remember the exact moment that changed my opinion about Styled Components.
 
 # Before
 ____
