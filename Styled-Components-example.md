@@ -30,7 +30,7 @@ I wanted to create a reusable custom button component that could accept a number
 # After
 _____
 
-After refactoring the return statement of this component its return statement only handled presentation logic and all logic related to styling was refactored into [custom-button.styles.jsx](https://github.com/tomzacchia/ecommerce-project/blob/c1bd87896292674bdfad3a66691c87426c998a51/src/components/custom-button/custom-button.styles.jsx). What I really enjoyed about this approach was the separation of concern. There was no need to clutter the component with style related logic. In addition I like the fact each file served a specific purpose and should the component get more complex, it will make it easier for others to go through the code. 
+After refactoring this component its return statement only contained JSX and all logic related to styling was refactored into [custom-button.styles.jsx](https://github.com/tomzacchia/ecommerce-project/blob/c1bd87896292674bdfad3a66691c87426c998a51/src/components/custom-button/custom-button.styles.jsx). What I really enjoyed about this approach was the separation of concern. There was no need to clutter the component with style related logic, which could grow in size later on. In addition I like the fact each file served a specific purpose and should the component get more complex, it will make it easier for others to go through the code. 
 
 ```javascript
   return (
