@@ -4,7 +4,7 @@ Long ago when I first started learning web development I remember being amazed a
 
 When [Andrei](https://github.com/aneagoie) first presented the concept of Styled Components I was extremely reluctant to accept this new approach. 
 
-![Twitching face](https://media.giphy.com/media/iTOSoEs4eFwqs/giphy.gif/). 
+![Twitching face](https://im7.ezgif.com/tmp/ezgif-7-145215e38136.gif). 
 
 However my attitude towards Styled Components slow changed as I wrote more of them. In particular I remember the exact moment when I saw their usefulness.
 
