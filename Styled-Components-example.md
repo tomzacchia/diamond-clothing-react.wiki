@@ -41,6 +41,10 @@ After refactoring the return statement of this component its return statement on
   );
 ```
 
+# Results of Refactor
+____
+
 Component: [Custom Button](https://github.com/tomzacchia/ecommerce-project/blob/master/src/components/custom-button/custom-button.component.jsx)
+
 Component style: [Custom Button Styles](https://github.com/tomzacchia/ecommerce-project/blob/master/src/components/custom-button/custom-button.styles.jsx)
 
