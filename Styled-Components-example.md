@@ -15,8 +15,32 @@ I wanted to create a reusable custom button component that could accept a number
   if (isGoogleSignIn) buttonClassName += ' google-sign-in';
 
   if (inverted) buttonClassName += ' inverted';
+
+  return (
+    <button className={buttonClassName} type={type} onClick={onClick}>
+      {children}
+    </button>
+  );
 ```
 
+# After
+_____
+
+After refactoring the return statement of this component its return statement only handled presentation logic and all logic related to styling was refactored into [custom-button.styles.jsx](https://github.com/tomzacchia/ecommerce-project/blob/c1bd87896292674bdfad3a66691c87426c998a51/src/components/custom-button/custom-button.styles.jsx). 
+
+```javascript
+  return (
+    <CustomButtonContainer
+      type={type}
+      onClick={onClick}
+      isGoogleSignIn={isGoogleSignIn}
+      inverted={inverted}
+    >
+      {children}
+    </CustomButtonContainer>
+  );
+```
 
 Component: [Custom Button](https://github.com/tomzacchia/ecommerce-project/blob/master/src/components/custom-button/custom-button.component.jsx)
 Component style: [Custom Button Styles](https://github.com/tomzacchia/ecommerce-project/blob/master/src/components/custom-button/custom-button.styles.jsx)
+
