@@ -6,7 +6,7 @@ SASS offers rich features such as variables, mixings and nesting (CSS does allow
 
 When [Andrei](https://github.com/aneagoie) first presented the concept of Styled Components I was extremely reluctant to accept this new approach. 
 
-![Twitching face](https://im7.ezgif.com/tmp/ezgif-7-145215e38136.gif). 
+![Twitching face](https://media.giphy.com/media/lz9lPkqddgoec/giphy.gif). 
 
 However my attitude towards Styled Components slow changed as I wrote more of them. In particular I remember the exact moment that changed my opinion about Styled Components.
 
